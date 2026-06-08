@@ -141,6 +141,19 @@ Common categories — read the corresponding reference for details:
 
 ---
 
+## CRITICAL: Before You Finish
+
+Before ending ANY debugging session, you MUST:
+
+1. Ask yourself: **"Did I discover something reusable about OPPO Watch development?"**
+2. If YES → append to `references/lessons.md` immediately, using the template format.
+3. If NO → you may skip, but briefly confirm: "No new reusable lessons from this session."
+
+**Skipping this step means future sessions will repeat the same debugging.
+This step is mandatory, not optional.**
+
+---
+
 ## C. Reference Files
 
 | File | When to read |
