@@ -1,0 +1,8 @@
+display_name: OPPO Watch APK Dev
+short_description: Build, install, mirror, and debug Android APKs on OPPO Watch devices with ADB, scrcpy, and logcat.
+default_prompt: >
+  Use this skill to safely build, install, and debug an Android watch APK on
+  an OPPO Watch device. Start by reading PROJECT_CONTEXT.md if present, check
+  adb device state, preserve app data with install -r, use scrcpy for visual
+  reproduction, and diagnose with logcat. Never run destructive commands
+  (uninstall, pm clear, fastboot, wipe) without explicit user request.
