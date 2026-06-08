@@ -77,8 +77,6 @@ if (-not $targetDevice) {
     }
 }
 
-$adbBase = "adb -s $targetDevice"
-
 # 4. Check device state
 $devState = ($deviceLines | Where-Object { $_ -match "^$targetDevice\s+" }) -split "\s+"
 if ($devState[1] -ne "device") {

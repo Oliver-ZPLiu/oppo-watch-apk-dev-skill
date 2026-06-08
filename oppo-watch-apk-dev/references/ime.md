@@ -5,7 +5,7 @@
 - Android apps **cannot** force-open a specific IME's voice input UI directly.
 - Apps can request the system to show the soft keyboard via
   `InputMethodManager.showSoftInput()`.
-- If the system IME supports voice input, the voice result is回填 (filled back)
+- If the system IME supports voice input, the voice result is filled back
   into the `EditText`.
 - **IME voice input** and **in-app microphone recording / STT** are two
   completely different approaches.

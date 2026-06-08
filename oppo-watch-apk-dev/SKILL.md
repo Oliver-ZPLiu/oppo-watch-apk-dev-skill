@@ -132,25 +132,18 @@ Common categories — read the corresponding reference for details:
 | APK packaging / native libs | `references/packaging.md` |
 | Permissions / manifest | `references/permissions.md` |
 
-### 9. Learn
-
-- If you discover a reusable OPPO Watch debugging lesson, append it to
-  `references/lessons.md`.
-- Project-specific conclusions go into the project's `PROJECT_CONTEXT.md`,
-  not here — unless the insight is universal to OPPO Watch development.
-
----
-
-## CRITICAL: Before You Finish
+### 9. Learn (MANDATORY)
 
 Before ending ANY debugging session, you MUST:
 
 1. Ask yourself: **"Did I discover something reusable about OPPO Watch development?"**
 2. If YES → append to `references/lessons.md` immediately, using the template format.
-3. If NO → you may skip, but briefly confirm: "No new reusable lessons from this session."
+3. If NO → briefly confirm: "No new reusable lessons from this session."
 
-**Skipping this step means future sessions will repeat the same debugging.
-This step is mandatory, not optional.**
+Project-specific conclusions go into the project's `PROJECT_CONTEXT.md`,
+not here — unless the insight is universal to OPPO Watch development.
+
+**Skipping this step means future sessions will repeat the same debugging.**
 
 ---
 
